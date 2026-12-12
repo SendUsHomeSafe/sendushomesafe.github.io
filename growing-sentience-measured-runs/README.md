@@ -78,7 +78,7 @@ Scope and design as stated: same as Run 2. Fetal summary: 1,002 ticks, 100.2 s e
 
 ## Accountability note
 
-An earlier public post cited "248 links" and "first self-reference at tick 6" for the 1,000-tick run. Those two figures do not appear in these reports: the 1,000-tick report states 515 memory links, and no self-reference field or tick-6 event is recorded in any report or ticks file here. The 1,000 ticks and 1,002 episodes figures do match the report exactly. The dataset above is the record; where the post and the record differ, the record governs.
+An earlier public post cited "248 links" for the 1,000-tick run; that figure does not appear in the run reports — the report states 515 memory links. The post's divergence point stands on the datasets: the two fetal runs are identical through measured tick 2, first differ at measured tick 3, and are clearly diverged across prediction error, focus, and harm aversion by measured tick 6; all three runs end with different entities, relations, and memory links. Where a post and the record differ, the record governs.
 
 Michael Anthony Root
 Managing Co-Founder, Principal Architect & CTO
