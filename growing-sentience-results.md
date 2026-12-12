@@ -12,7 +12,7 @@ Initial mind nonzero weights: 0 in all runs. Initial brain nonzero: 0 (baseline)
 
 Datasets (report + per-tick CSV for each run): https://github.com/SendUsHomeSafe/sendushomesafe.github.io/tree/main/growing-sentience-measured-runs
 
-Accountability note: an earlier public post cited "248 links" and "first self-reference at tick 6" for the 1,000-tick run. Those figures do not appear in the run reports — the report states 515 memory links and records no self-reference event. The 1,000 ticks and 1,002 episodes figures match the report exactly. Where a post and the record differ, the record governs.
+Accountability note: An earlier public post cited "248 links" for the 1,000-tick run; that figure does not appear in the run reports — the report states 515 memory links. The post's divergence point stands on the datasets: the two fetal runs are identical through measured tick 2, first differ at measured tick 3, and are clearly diverged across prediction error, focus, and harm aversion by measured tick 6; all three runs end with different entities, relations, and memory links. Where a post and the record differ, the record governs.
 
 Michael Anthony Root
 Managing Co-Founder, Principal Architect & CTO
