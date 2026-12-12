@@ -1,0 +1,133 @@
+{
+  "status": "completed",
+  "scope": "full-state read, fresh organism, no checkpoints",
+  "design": "31/31 decisions settled 2026-11-26; code is the Nov 11 build (baseline \u2014 settled-design implementation starts reflex-first)",
+  "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+  "architecture": "aarch64",
+  "threads": 2,
+  "dt_seconds": 0.1,
+  "requested_measured_ticks": 100,
+  "warmup_ticks": 2,
+  "checkpoints_saved": false,
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "device": "cpu",
+  "learning_enabled": true,
+  "compute_backend": "cpu (plain torch; no ComputeBackend module)",
+  "available_backends": [
+    "cpu"
+  ],
+  "backend_validation": "unavailable: ModuleNotFoundError(\"No module named 'ComputeBackend'\")",
+  "hostmind_init_seconds": 1.951062083011493,
+  "hostmind_parameters": 1019642368,
+  "brain_init_seconds": 0.524863749044016,
+  "startup_seconds": 4.443839893909171,
+  "initial_summary": {
+    "mind_nonzero": 0,
+    "brain_nonzero": 0,
+    "ltm": {
+      "schema_version": 5,
+      "retrieval_engine": null,
+      "perceptual_sample_count": null,
+      "predictive_cache_entries": null,
+      "retrieval_space_parameter_count": null,
+      "retrieval_spaces": {
+        "automatic": {
+          "sequence": 0,
+          "candidate_count": 0
+        },
+        "brain": {
+          "sequence": 0,
+          "candidate_count": 0
+        },
+        "hostmind": {
+          "sequence": 0,
+          "candidate_count": 0
+        }
+      },
+      "episodes": 0,
+      "entities": 0,
+      "relations": 0,
+      "memory_links": 0,
+      "tracker": {
+        "observed_tick": -1,
+        "candidate_ids": [],
+        "candidate_count": 0,
+        "sequence": 0
+      },
+      "tracker_error": "",
+      "db_path": "/data/data/com.termux/files/home/GrowingSentience_Emotion_Integrated/benchmark_results/fullstate_i2tizzgf/organism/long_term_memory.sqlite3",
+      "db_bytes": 4096
+    }
+  },
+  "completed_measured_ticks": 100,
+  "mean_tick_ms": 1992.103279401781,
+  "median_tick_ms": 2117.4728379701264,
+  "p95_tick_ms": 2865.1250381255522,
+  "max_tick_ms": 3150.4816649248824,
+  "ticks_per_second": 0.5019820058226575,
+  "peak_process_RSS_MiB": 4583.90234375,
+  "final_summary": {
+    "mind_nonzero": 3108986,
+    "brain_nonzero": 1238353,
+    "ltm": {
+      "schema_version": 5,
+      "retrieval_engine": null,
+      "perceptual_sample_count": null,
+      "predictive_cache_entries": null,
+      "retrieval_space_parameter_count": null,
+      "retrieval_spaces": {
+        "automatic": {
+          "sequence": 102,
+          "candidate_count": 10
+        },
+        "brain": {
+          "sequence": 102,
+          "candidate_count": 10
+        },
+        "hostmind": {
+          "sequence": 102,
+          "candidate_count": 10
+        }
+      },
+      "episodes": 102,
+      "entities": 138,
+      "relations": 0,
+      "memory_links": 83,
+      "tracker": {
+        "observed_tick": 101,
+        "candidate_ids": [
+          "event_503adb165c76d8ef466bbd83",
+          "event_fed0f123ad40c75c7e9aa7cc",
+          "event_2a3b50d95d38652a97bb86c0",
+          "event_d5657d9ccc836be4f66af26b",
+          "event_041713388e3b995c29fa698c",
+          "event_e7e1a9fb5ea317161730ab25",
+          "event_e89728ffb6b24ff8818d8804",
+          "event_b679d8ee669f630e532f8925",
+          "event_3f7d066c4f2193d3cccefce5",
+          "event_0ca688607ba2a84b200dead1"
+        ],
+        "candidate_count": 10,
+        "sequence": 102
+      },
+      "tracker_error": "",
+      "db_path": "/data/data/com.termux/files/home/GrowingSentience_Emotion_Integrated/benchmark_results/fullstate_i2tizzgf/organism/long_term_memory.sqlite3",
+      "db_bytes": 48164864
+    }
+  },
+  "diff": {
+    "mind_nonzero_learned": 3108986,
+    "brain_nonzero_learned": 1238353,
+    "mind_plasticity_updates": 29896,
+    "brain_learning_updates": 26,
+    "ltm": {
+      "episodes": 102,
+      "entities": 138,
+      "relations": 0,
+      "memory_links": 83
+    },
+    "prediction_error_first_to_last": 0.18983516850490523
+  },
+  "total_elapsed_seconds": 210.038089190959
+}

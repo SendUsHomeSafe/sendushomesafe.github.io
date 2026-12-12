@@ -1,0 +1,154 @@
+{
+  "status": "completed",
+  "scope": "full-state read, fresh organism, fetal (womb) environment, no checkpoints",
+  "design": "Settled design, 31/31 decisions decided 2026-11-26, implemented reflex-first (decision #31): motor projection initialized FROM the brainstem reflex matrix; moral_constraints deleted (#24); no stages (#12); signed dopamine x acetylcholine learning (#5); 383-dimension representation dropped (#26/#29); brain raw, mind gated (#30); Thread 97 body combine (#4).",
+  "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+  "architecture": "aarch64",
+  "threads": 2,
+  "dt_seconds": 0.1,
+  "requested_measured_ticks": 1000,
+  "warmup_ticks": 2,
+  "checkpoints_saved": false,
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "device": "cpu",
+  "learning_enabled": true,
+  "compute_backend": "cpu (plain torch; no ComputeBackend module)",
+  "available_backends": [
+    "cpu"
+  ],
+  "backend_validation": "unavailable: ModuleNotFoundError(\"No module named 'ComputeBackend'\")",
+  "hostmind_init_seconds": 0.6886504690628499,
+  "hostmind_parameters": 1019642368,
+  "brain_init_seconds": 0.14917890587821603,
+  "startup_seconds": 1.9408878639806062,
+  "fetal_environment": true,
+  "initial_summary": {
+    "mind_nonzero": 0,
+    "brain_nonzero": 2105,
+    "reflex_bootstrap": {
+      "motor_proj_nonzero": 2105,
+      "reflex_bootstrap_nonzero": 2105,
+      "association_weights_zero": true
+    },
+    "ltm": {
+      "schema_version": 5,
+      "retrieval_engine": null,
+      "perceptual_sample_count": null,
+      "predictive_cache_entries": null,
+      "retrieval_space_parameter_count": null,
+      "retrieval_spaces": {
+        "automatic": {
+          "sequence": 0,
+          "candidate_count": 0
+        },
+        "brain": {
+          "sequence": 0,
+          "candidate_count": 0
+        },
+        "hostmind": {
+          "sequence": 0,
+          "candidate_count": 0
+        }
+      },
+      "episodes": 0,
+      "entities": 0,
+      "relations": 0,
+      "memory_links": 0,
+      "tracker": {
+        "observed_tick": -1,
+        "candidate_ids": [],
+        "candidate_count": 0,
+        "sequence": 0
+      },
+      "tracker_error": "",
+      "db_path": "/data/data/com.termux/files/home/GrowingSentience_Settled_Design/benchmark_results/fullstate_bipvsij6/organism/long_term_memory.sqlite3",
+      "db_bytes": 4096
+    }
+  },
+  "completed_measured_ticks": 1000,
+  "mean_tick_ms": 1727.2841184090357,
+  "median_tick_ms": 1768.3816138887778,
+  "p95_tick_ms": 3001.6305951285176,
+  "max_tick_ms": 5597.037082072347,
+  "ticks_per_second": 0.5789435503645333,
+  "peak_process_RSS_MiB": 5723.6484375,
+  "final_summary": {
+    "mind_nonzero": 3258481,
+    "brain_nonzero": 1347394,
+    "ltm": {
+      "schema_version": 5,
+      "retrieval_engine": null,
+      "perceptual_sample_count": null,
+      "predictive_cache_entries": null,
+      "retrieval_space_parameter_count": null,
+      "retrieval_spaces": {
+        "automatic": {
+          "sequence": 1002,
+          "candidate_count": 10
+        },
+        "brain": {
+          "sequence": 1002,
+          "candidate_count": 10
+        },
+        "hostmind": {
+          "sequence": 1002,
+          "candidate_count": 10
+        }
+      },
+      "episodes": 1002,
+      "entities": 11,
+      "relations": 18,
+      "memory_links": 515,
+      "tracker": {
+        "observed_tick": 1001,
+        "candidate_ids": [
+          "event_6224649386ba82f382647a8a",
+          "event_310c7200b43118e978eaefee",
+          "event_330f8536e17c3f04d1eda1be",
+          "event_8b5e4ca348096c62bd5b90c6",
+          "event_23b386336e222370542fe613",
+          "event_293d8d126f71573eba349599",
+          "event_a3cc24d74a30218d132cb810",
+          "event_d427eaa85b27f9e0ec1f4410",
+          "event_305fa6e3037a3a05c91b26c1",
+          "event_03000b4555e746ecff1fc19e"
+        ],
+        "candidate_count": 10,
+        "sequence": 1002
+      },
+      "tracker_error": "",
+      "db_path": "/data/data/com.termux/files/home/GrowingSentience_Settled_Design/benchmark_results/fullstate_bipvsij6/organism/long_term_memory.sqlite3",
+      "db_bytes": 355250176
+    }
+  },
+  "diff": {
+    "mind_nonzero_learned": 3258481,
+    "brain_nonzero_learned": 1345289,
+    "mind_plasticity_updates": 296296,
+    "brain_learning_updates": 251,
+    "ltm": {
+      "episodes": 1002,
+      "entities": 11,
+      "relations": 18,
+      "memory_links": 515
+    },
+    "prediction_error_first_to_last": 0.24196823314997584
+  },
+  "total_elapsed_seconds": 1749.150709228823,
+  "fetal_summary": {
+    "ticks": 1002,
+    "elapsed_seconds": 100.19999999999858,
+    "birth_tick": null,
+    "handed_over": false,
+    "maternal_heart_rate_bpm": 76.0,
+    "mother_adipose_cm": 1.5,
+    "mother_activity_level": 0.5,
+    "mother_meal_interval_hours": 5.0,
+    "adipose_transmittance": 0.19999999999999998,
+    "audio_occlusion": 0.3,
+    "heartbeat_audibility": 0.99999613811732,
+    "heartbeat_audible": true,
+    "smell_spectrum_position": "liquid_smell_taste"
+  }
+}
