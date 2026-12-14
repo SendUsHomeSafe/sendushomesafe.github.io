@@ -1,0 +1,18 @@
+# SUHS
+
+> SUHS is an independent technology research and development company. Its five projects are Edge Gateway, NewGalaxyS, Growing Sentience, Agentic Host, and RQPL.
+
+## HomeSpace
+
+HomeSpace is SUHS's open namespace registry. Anyone can register a free website at yourname.sendushomesafe.com with a built-in editor — no hosting fees, no tracking, no data collection. With the free SUHS Browser, the same site is yourname.suhs and its editor is yourname.root.
+
+- HomeSpace registry: https://suhs-web.pages.dev/
+- SUHS home: https://sendushomesafe.com/
+
+## Projects
+
+- Edge Gateway: sovereign namespace infrastructure and device-level routing.
+- NewGalaxyS: localized mobile computation.
+- Growing Sentience: developmental artificial organism research.
+- Agentic Host: organism runtime and physical embodiment.
+- RQPL: recursive computational research.
