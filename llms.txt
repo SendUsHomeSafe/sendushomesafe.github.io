@@ -16,3 +16,9 @@ HomeSpace is SUHS's open namespace registry. Anyone can register a free website 
 - Growing Sentience: developmental artificial organism research.
 - Agentic Host: organism runtime and physical embodiment.
 - RQPL: recursive computational research.
+
+## SUHS Public Benefactor Program
+
+Unrestricted contributions of any amount, and in-kind hardware or compute, toward obtaining hardware to run the full Growing Sentience organism and its simulated environment. No equity, ownership, control, board seat, repayment, or IP rights. Not a charity; contributions are not tax-deductible by default. Public ledger on the program page; contributions of $500 or more are posted in recognition with the contributor's permission. Recognition only with permission.
+
+- Benefactor program: https://sendushomesafe.com/benefactors.html
