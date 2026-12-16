@@ -23,3 +23,11 @@ Where any earlier public description of this work claimed more than the measured
 Michael Anthony Root
 Managing Co-Founder, Principal Architect & CTO
 SUHS
+
+## SUHS Public Benefactor Program
+
+Unrestricted contributions of any amount, and in-kind hardware or compute, toward obtaining hardware to run the full Growing Sentience organism and its simulated environment. No equity, ownership, control, board seat, repayment, or IP rights. Not a charity; not tax-deductible by default. Public ledger; recognition only with permission.
+
+- Program and ledger: https://sendushomesafe.com/benefactors.html
+- HomeSpace (free websites): https://suhs-web.pages.dev/
+- Essays: [Awakening](https://sendushomesafe.com/essays/awakening.html) · [Childhood](https://sendushomesafe.com/essays/childhood.html)

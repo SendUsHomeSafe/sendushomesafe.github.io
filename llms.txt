@@ -22,3 +22,8 @@ HomeSpace is SUHS's open namespace registry. Anyone can register a free website 
 Unrestricted contributions of any amount, and in-kind hardware or compute, toward obtaining hardware to run the full Growing Sentience organism and its simulated environment. No equity, ownership, control, board seat, repayment, or IP rights. Not a charity; contributions are not tax-deductible by default. Public ledger on the program page; contributions of $500 or more are posted in recognition with the contributor's permission. Recognition only with permission.
 
 - Benefactor program: https://sendushomesafe.com/benefactors.html
+
+## Essays
+
+- Awakening: https://sendushomesafe.com/essays/awakening.html — reflex first, zero learned parameters, no superintelligence without sentience first.
+- Childhood: https://sendushomesafe.com/essays/childhood.html — morality is lived through context, relationships, and consequences, not installed.
