@@ -106,10 +106,12 @@ table{width:100%;border-collapse:collapse;margin-top:22px}th,td{text-align:left;
 .empty{color:var(--muted);border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--panel);max-width:820px}
 .note{border-left:2px solid var(--gold);padding:13px 17px;background:rgba(212,177,108,.055);color:var(--muted);max-width:820px}
 footer{border-top:1px solid var(--line);padding:27px 0 38px;color:#8498aa;font-size:.82rem}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.shell{width:min(var(--max),calc(100% - 28px))}.nav-links{display:none}}
+.menu-button{display:none;border:1px solid var(--line);color:var(--text);background:transparent;border-radius:10px;padding:9px 12px}.mobile-links{display:none;padding:0 0 14px}.mobile-links.open{display:grid}.mobile-links a{padding:10px 3px;color:var(--muted);border-top:1px solid var(--line);text-decoration:none}@media(max-width:900px){.nav-links{display:none}.menu-button{display:inline-flex}}@media(max-width:760px){.grid{grid-template-columns:1fr}.shell{width:min(var(--max),calc(100% - 28px))}}
 </style></head><body>
 <header class="site-header"><div class="shell nav"><a class="brand" href="/">SUHS</a>
-<nav class="nav-links" aria-label="Main navigation"><a href="/#company">Company</a><a href="/#projects">Projects</a><a href="/#partnerships">Partnerships</a><a href="/benefactors.html">Benefactors</a></nav></div></header>
+<nav class="nav-links" aria-label="Main navigation"><a href="/#company">Company</a><a href="/#projects">Projects</a><a href="/#development">Development</a><a href="/#partnerships">Partnerships</a><a href="/#browser">Browser</a><a href="/measurements.html">Measurements</a><a href="/benefactors.html">Benefactors</a></nav>
+<button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mobileLinks">Menu</button>
+</div><nav class="shell mobile-links" id="mobileLinks" aria-label="Mobile navigation"><a href="/#company">Company</a><a href="/#projects">Projects</a><a href="/#development">Development</a><a href="/#partnerships">Partnerships</a><a href="/#browser">Browser</a><a href="/measurements.html">Measurements</a><a href="/benefactors.html">Benefactors</a></nav></header>
 <main>
 <div class="shell hero"><div class="eyebrow">SUHS Public Benefactor Program</div>
 <h1>Any amount helps build <span>a life it can learn from.</span></h1>
@@ -169,4 +171,16 @@ footer{border-top:1px solid var(--line);padding:27px 0 38px;color:#8498aa;font-s
 </div></section>
 </main>
 <footer><div class="shell">© 2026 SUHS. All rights reserved. · <a href="/">sendushomesafe.com</a> · Michael Anthony Root, Managing Co-Founder, Principal Architect &amp; CTO, SUHS</div></footer>
+<script>
+  const menuButton = document.getElementById("menuButton");
+  const mobileLinks = document.getElementById("mobileLinks");
+  menuButton.addEventListener("click", () => {
+    const isOpen = mobileLinks.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+  });
+  mobileLinks.addEventListener("click", () => {
+    mobileLinks.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+  });
+</script>
 </body></html>

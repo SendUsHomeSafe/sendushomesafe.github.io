@@ -27,3 +27,8 @@ Unrestricted contributions of any amount, and in-kind hardware or compute, towar
 
 - Awakening: https://sendushomesafe.com/essays/awakening.html — reflex first, zero learned parameters, no superintelligence without sentience first.
 - Childhood: https://sendushomesafe.com/essays/childhood.html — morality is lived through context, relationships, and consequences, not installed.
+
+## Growing Sentience measured runs
+
+- Measurements: https://sendushomesafe.com/measurements.html — measured-run results taken directly from the published run reports; divergence by tick 6 is individuality of trajectory, not proof of personhood or sentience.
+- Datasets: https://github.com/SendUsHomeSafe/sendushomesafe.github.io/tree/main/growing-sentience-measured-runs
