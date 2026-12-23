@@ -107,6 +107,7 @@ table{width:100%;border-collapse:collapse;margin-top:22px}th,td{text-align:left;
 .note{border-left:2px solid var(--gold);padding:13px 17px;background:rgba(212,177,108,.055);color:var(--muted);max-width:820px}
 footer{border-top:1px solid var(--line);padding:27px 0 38px;color:#8498aa;font-size:.82rem}
 .menu-button{display:none;border:1px solid var(--line);color:var(--text);background:transparent;border-radius:10px;padding:9px 12px}.mobile-links{display:none;padding:0 0 14px}.mobile-links.open{display:grid}.mobile-links a{padding:10px 3px;color:var(--muted);border-top:1px solid var(--line);text-decoration:none}@media(max-width:900px){.nav-links{display:none}.menu-button{display:inline-flex}}@media(max-width:760px){.grid{grid-template-columns:1fr}.shell{width:min(var(--max),calc(100% - 28px))}}
+/* housekeeping-overflow */ img,pre,code{max-width:100%}pre{overflow-x:auto}.table-wrap{overflow-x:auto;max-width:100%}body{overflow-x:hidden}a,code{overflow-wrap:anywhere}
 </style></head><body>
 <header class="site-header"><div class="shell nav"><a class="brand" href="/">SUHS</a>
 <nav class="nav-links" aria-label="Main navigation"><a href="/#company">Company</a><a href="/#projects">Projects</a><a href="/#development">Development</a><a href="/#partnerships">Partnerships</a><a href="/#browser">Browser</a><a href="/measurements.html">Measurements</a><a href="/benefactors.html">Benefactors</a></nav>
@@ -152,8 +153,8 @@ footer{border-top:1px solid var(--line);padding:27px 0 38px;color:#8498aa;font-s
 <div class="rule"></div>
 <section id="ledger"><div class="shell"><h2>Public ledger</h2>
 <div class="copy"><p>Keep the record, publish the record, stand behind the record. Contributions are entered here. <strong>Contributions of $500 or more will be posted in recognition</strong> — with the contributor's permission; anyone who prefers anonymity stays anonymous. Smaller contributions are recorded in aggregate, and named only with permission.</p></div>
-<table aria-label="SUHS Public Benefactor ledger"><thead><tr><th>Date</th><th>Benefactor</th><th>Contribution</th><th>Recognition</th></tr></thead>
-<tbody><tr><td colspan="4">No contributions recorded yet. The first entry will be posted here.</td></tr></tbody></table>
+<div class="table-wrap"><table aria-label="SUHS Public Benefactor ledger"><thead><tr><th>Date</th><th>Benefactor</th><th>Contribution</th><th>Recognition</th></tr></thead>
+<tbody><tr><td colspan="4">No contributions recorded yet. The first entry will be posted here.</td></tr></tbody></table></div>
 </div></section>
 <div class="rule"></div>
 <section id="faq"><div class="shell"><h2>Frequently asked questions</h2>
@@ -170,7 +171,7 @@ footer{border-top:1px solid var(--line);padding:27px 0 38px;color:#8498aa;font-s
 <div class="copy"><p>Read the series: <a href="/essays/awakening.html">Awakening</a> · <a href="/essays/childhood.html">Childhood</a></p></div>
 </div></section>
 </main>
-<footer><div class="shell">© 2026 SUHS. All rights reserved. · <a href="/">sendushomesafe.com</a> · Michael Anthony Root, Managing Co-Founder, Principal Architect &amp; CTO, SUHS</div></footer>
+<footer><div class="shell">© 2026 SUHS. All rights reserved. · <a href="/">sendushomesafe.com</a> · Michael Anthony Root / Managing Co-Founder, Principal Architect &amp; CTO / SUHS</div></footer>
 <script>
   const menuButton = document.getElementById("menuButton");
   const mobileLinks = document.getElementById("mobileLinks");

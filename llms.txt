@@ -4,7 +4,7 @@
 
 ## HomeSpace
 
-HomeSpace is SUHS's open namespace registry. Anyone can register a free website at yourname.sendushomesafe.com with a built-in editor — no hosting fees, no tracking, no data collection. With the free SUHS Browser, the same site is yourname.suhs and its editor is yourname.root.
+HomeSpace is SUHS's open namespace registry. Anyone can register a first free website at yourname.sendushomesafe.com with a built-in editor — no hosting fees. SUHS adds no analytics and no tracking and does not sell data; account and payment data are stored to run the service. Each additional website is $50 one time; first 2 admin/employee profiles free; each additional employee $10/month recurring until cancelled. With the free SUHS Browser, the same site is yourname.suhs and its editor is yourname.root.
 
 - HomeSpace registry: https://suhs-web.pages.dev/
 - SUHS home: https://sendushomesafe.com/
