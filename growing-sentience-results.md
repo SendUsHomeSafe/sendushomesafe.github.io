@@ -31,6 +31,27 @@ Full data: https://github.com/SendUsHomeSafe/sendushomesafe.github.io/tree/main/
 
 The November observation stands. The attribution does not. Divergence from truly identical state, code, and inputs comes from an unrecorded variable, not from individuality. Individuality has to enter through genome, environment, and a lived history that actually differs. None of this proves personhood, sentience, or understanding.
 
+## Cold-gust test, December 26, 2026
+
+Simulated winter air gusting up under a mother's coat: womb temperature dipping from 37.0 °C to 35.5 °C for 3 consecutive ticks, 6 gusts at seeded random intervals, 100-tick fetal runs, each schedule run twice with different `PYTHONHASHSEED` values (1 and 424242) on the virtual machine (x86) and the Galaxy S25 Ultra (ARM, interim compute). Baseline is the divergence test above. Diagnostic ticks only; no life run.
+
+- Schedule A, seed 20261226: gust starts [19, 25, 43, 60, 71, 88]
+- Schedule B, seed 20261227: gust starts [13, 20, 33, 40, 52, 79]
+
+Honest caveat: the simulated temperature is global womb temperature. Per-region belly-side contact temperature exists as a touch field, but the body's contact handler does not consume it, so belly-side localization is not modeled — a conducted womb-temperature dip only.
+
+Result: A repeats bit-identical and B repeats bit-identical on both machines (excluding tick timing). Baseline, A, and B are mutually divergent on both machines: A first differs from baseline in prediction error at tick 20, B at tick 14, A against B at tick 14 — the same ticks on both machines, one tick after each first gust. Association edges 79,003 and triplets 11,879 in every condition on both machines, with distinct association content hashes per condition. Brain nonzero: baseline 1,621,407; A 1,624,400 (+2,993); B 1,624,272 (+2,865) — identical counts on both machines. Mind nonzero 3,910,564 in every run.
+
+- Virtual machine A: mind `1e70d3494886aee30ef2a6c06de5d6c5`; brain_shell `e14d7bc97c160ebc8116d7d308bd6966`; `assoc_md5 01cba8f53e05b69b5c12f2e19719f9e4`; tick-99 prediction error 0.242614098106967
+- Virtual machine B: mind `f40f8e478aa9ec5edfb8a866c7399c57`; brain_shell `3b492191d15d651c48cc1ba63c895cd2`; `assoc_md5 caf3a46b2bf21f6a7626baef60c20ec3`; tick-99 prediction error 0.24260989638051797
+- Ultra A: mind `9f672580e091a06a5e0a81afa877b4c3`; brain_shell `8caf48e89db4b736a3c921fd8405502e`; `assoc_md5 a3ecd31362a812895b6b8e09e430090c`; tick-99 prediction error 0.24261409796087896
+- Ultra B: mind `e3ccefe358194247f522709e6c97c10c`; brain_shell `80f9344e94ad59baae04965031755daa`; `assoc_md5 e933a8cf2a73f6a69cf994a783552a83`; tick-99 prediction error 0.2426098999889895
+- Baseline tick-99 prediction error: 0.24260845491803718 (virtual machine), 0.24260845491656013 (Ultra); baseline `assoc_md5` fd9b598d79ff02d8f9a00314947d241a (virtual machine), c4a049de0cde0977c70b2d7aabf603c7 (Ultra)
+
+Across machines, maximum prediction-error difference over 100 ticks: A 2.9e-8, B 1.8e-8, baseline 2.3e-8. Determinism is exact within a platform and near-identical across ARM/x86; bit-exact replay is same-platform. Identical experience gives the identical life; differing lived input gives a differing individual, recorded and replayable. None of this proves personhood, sentience, or understanding.
+
+Full data: https://github.com/SendUsHomeSafe/sendushomesafe.github.io/tree/main/growing-sentience-measured-runs/cold-gust-2026-12-26
+
 Michael Anthony Root
 Managing Co-Founder, Principal Architect & CTO
 SUHS
