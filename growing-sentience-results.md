@@ -52,6 +52,26 @@ Across machines, maximum prediction-error difference over 100 ticks: A 2.9e-8, B
 
 Full data: https://github.com/SendUsHomeSafe/sendushomesafe.github.io/tree/main/growing-sentience-measured-runs/cold-gust-2026-12-26
 
+## Delayed-probe test, December 27, 2026
+
+Baseline, cold A, and cold B extended to 220 ticks, gusts only in the first 100, identical warm probe 38.5 °C at ticks 180–182 in all conditions, more than 90 ticks after the last gust. Each condition twice, `PYTHONHASHSEED` 1 and 424242, virtual machine. Diagnostic ticks only; no life run. Caveat: global womb temperature, belly-side localization not modeled.
+
+Result: null. Repeats bit-identical excluding `tick_ms`. Pre-probe ripple (ticks 170–179) maximum absolute prediction-error difference from baseline 6.45e-7 (A) and 6.76e-7 (B). Probe response amplitude from tick 179: baseline +0.0015757163, cold A +0.0015757145, cold B +0.0015757068 — identical to parts per million. Final association edges 79,791 and triplets 11,966 in all conditions, content hashes distinct; brain nonzero baseline 1,710,780, A 1,713,759, B 1,713,631; mind nonzero 3,910,564 in all. Persistent internal trace, no measurable shaping of response to a novel warm event at 220 ticks.
+
+Full data: https://github.com/SendUsHomeSafe/sendushomesafe.github.io/tree/main/growing-sentience-measured-runs/delayed-probe-2026-12-27
+
+## Contingent-feedback foot experiment, December 27, 2026
+
+Pressure to the left foot, reflexive movement, then muffled maternal praise plus touch at the foot: contingent feedback (+2 ticks) against identical non-contingent feedback (+5 ticks) and pressure alone. Calibration 5, training 40, probe 10, feedback-only 5; 600 ticks per run; each condition twice. Disclosures: scalar audio feature levels, no waveform; mother-speech social-safety signal identical in both feedback conditions; contact temperature not consumed by the body; brain motor withdraw saturates at about 0.33, so amplitude is measured on body reflex drive.
+
+Original result: probe mean peak delta contingent 0.16874999, non-contingent 0.16875000, pressure-only 0.16875000 — identical to about 1e-8. Criterion not met. That identical exposed a flaw in us: body reflex amplitude was a fixed formula, same stimulus, same amplitude, forever. Not biology; a fixed strength cannot carry a history.
+
+Reflex gains rebuilt as state — start value only, habituation below start, sensitization from damage and inflammation, fatigue and recovery, arousal, sleep, neuromodulator, maturation, and descending modulation; no preset valence in the gain path. Same test re-run: calibration 0.19715703; probe contingent 0.14682148, non-contingent 0.13956417, pressure-only 0.15432967. Probe amplitude fell 22–29% from calibration in all conditions: habituation real, contingency criterion still not met (contingent change between the two controls). Brain motor withdraw remained saturated in the probe (delta 0.0); gain and body amplitude move, brain motor expression remains capped.
+
+Full data: https://github.com/SendUsHomeSafe/sendushomesafe.github.io/tree/main/growing-sentience-measured-runs/contingent-foot-2026-12-27
+
+Null on contingency, published as null. None of this proves personhood, sentience, or understanding.
+
 Michael Anthony Root
 Managing Co-Founder, Principal Architect & CTO
 SUHS
